@@ -1,0 +1,144 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const stats = [
+  { number: "40+", label: "Brands Served" },
+  { number: "25%", label: "Avg. Lead Increase" },
+  { number: "90", label: "Days to Page 1" },
+  { number: "7", label: "Figure Results" }
+];
+
+const testimonials = [
+  {
+    name: "Brett Sheldon, LCSW",
+    title: "CEO, Launch Point Behavioral Health",
+    quote: "Within a couple of months, I was ranking at the top for my key searches. I've literally saved thousands of dollars working with Zechariah.",
+    result: "Top rankings in 2 months"
+  },
+  {
+    name: "Yonatan Vinnik, LSW",
+    title: "Child & Family Therapist",
+    quote: "Within one week, our business was showing up #1 on Google Maps for every target search term. I was blown away by how fast and effective the results were.",
+    result: "#1 on Google Maps in 1 week"
+  },
+  {
+    name: "Sean Littman",
+    title: "Founder, GiveSuite.com",
+    quote: "He fixed our merchant center account in under 10 hours which helped us yield nearly 7 figures in revenue. Highly recommend.",
+    result: "7-figure revenue impact"
+  }
+];
+
+const clients = ["JLUXURY", "Whitsunday", "ADORNA", "Myrtle Creek Ranch", "North Star Ranch"];
+---
+
+<Layout title="SEO Expert Israel">
+  <!-- Hero -->
+  <section class="section pt-16 md:pt-24">
+    <div class="container text-center">
+      <p class="text-[--color-brand-400] font-medium mb-4">Wharton-Educated SEO Specialist</p>
+      <h1 class="text-white mb-6">
+        From <span class="text-gradient">Invisible</span> to Page 1<br/>
+        in 90 Days or Less
+      </h1>
+      <p class="text-[--color-dark-200] text-lg max-w-2xl mx-auto mb-8">
+        Stop wasting money on agencies that overpromise. Get found on Google, ChatGPT, Reddit & Bing with proven strategies that deliver real ROI.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+        <a href="/contact" class="btn-primary">Schedule Free Consult</a>
+        <a href="/services" class="btn-secondary">View Services</a>
+      </div>
+      
+      <!-- Client logos -->
+      <p class="text-[--color-dark-400] text-sm mb-6">Trusted by businesses like:</p>
+      <div class="flex flex-wrap justify-center gap-6 opacity-60">
+        {clients.map(client => (
+          <span class="text-[--color-dark-300] font-medium">{client}</span>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="py-16 bg-[--color-dark-800]">
+    <div class="container">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        {stats.map(stat => (
+          <div class="text-center">
+            <div class="text-4xl md:text-5xl font-bold text-gradient mb-2">{stat.number}</div>
+            <div class="text-[--color-dark-300] text-sm">{stat.label}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem/Solution -->
+  <section class="section">
+    <div class="container">
+      <div class="max-w-3xl mx-auto text-center mb-12">
+        <h2 class="text-white mb-6">Tired of Being Invisible Online?</h2>
+        <p class="text-[--color-dark-200]">
+          Your competitors are getting the leads that should be yours. You've tried agencies that charge premium prices but deliver excuses. You need someone who actually understands search—and delivers results you can measure.
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="card">
+          <div class="text-[--color-brand-400] text-2xl mb-4">01</div>
+          <h3 class="text-white mb-3">Local SEO</h3>
+          <p class="text-[--color-dark-300] text-sm">Dominate Google Maps and local search. Get found when customers search for services in your area.</p>
+        </div>
+        <div class="card">
+          <div class="text-[--color-brand-400] text-2xl mb-4">02</div>
+          <h3 class="text-white mb-3">AI Search Optimization</h3>
+          <p class="text-[--color-dark-300] text-sm">Get recommended by ChatGPT, Perplexity, and AI search. The future of search is here.</p>
+        </div>
+        <div class="card">
+          <div class="text-[--color-brand-400] text-2xl mb-4">03</div>
+          <h3 class="text-white mb-3">Content Strategy</h3>
+          <p class="text-[--color-dark-300] text-sm">Strategic content that ranks and converts. No fluff—just content that brings qualified leads.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section bg-[--color-dark-800]">
+    <div class="container">
+      <h2 class="text-white text-center mb-4">Real Results from Real Clients</h2>
+      <p class="text-[--color-dark-300] text-center mb-12">Don't take my word for it—here's what clients say:</p>
+      
+      <div class="grid md:grid-cols-3 gap-6">
+        {testimonials.map(t => (
+          <div class="testimonial-card">
+            <div class="text-[--color-brand-400] text-xs font-semibold mb-4">{t.result}</div>
+            <p class="text-[--color-dark-100] mb-6 text-sm leading-relaxed">"{t.quote}"</p>
+            <div>
+              <div class="text-white font-semibold text-sm">{t.name}</div>
+              <div class="text-[--color-dark-400] text-xs">{t.title}</div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="bg-gradient-to-r from-[--color-brand-700] to-[--color-brand-600] rounded-2xl p-8 md:p-12 text-center">
+        <h2 class="text-white mb-4">Ready to Get Found?</h2>
+        <p class="text-[--color-brand-100] mb-8 max-w-xl mx-auto">
+          Book a free 20-minute consult. No pitch, no pressure—just honest advice on how to improve your search visibility.
+        </p>
+        <a href="/contact" class="inline-flex items-center gap-2 bg-white text-[--color-brand-700] font-semibold px-8 py-4 rounded-lg hover:bg-[--color-brand-50] transition-colors">
+          Schedule Free Consult
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>
